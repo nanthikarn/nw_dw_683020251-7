@@ -10,3 +10,5 @@ sources:
       - name: shippers
       - name: suppliers
       - name: employees
+      - name: products
+      - name: orders
