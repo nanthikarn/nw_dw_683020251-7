@@ -1,5 +1,6 @@
 select distinct
-    id as supplier_id,                                    
+    cast(split_part(supplier_ids, ';', 1) as integer) as supplier_id,
+    id as product_id,
     product_code,               
     product_name,               
     description,                

@@ -1,5 +1,10 @@
 select distinct
-    id as employees_id,
+    id as employee_id,
+    company,
+    last_name,
+    first_name,
+    email_address,
+    job_title,
     business_phone,
     home_phone,
     mobile_phone,
